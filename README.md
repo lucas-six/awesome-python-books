@@ -28,6 +28,7 @@
 - Swaroop C H. *[A Byte of Python](https://python.swaroopch.com)* (《简明Python教程》)
 - Mark Lutz. *Learning Python, 5th Edition* (2013) ISBN: 978-1-449-35573-9 (《Python学习手册 (第5版)》)
 - Al Sweigart. *Automate The Boring Stuff With Python* (2015) ISBN: 978-1-59327-599-0 (for non-CS staff)
+- Yasaka Hanini. *[Python Browser Automation Cookbook](https://www.amazon.com/dp/B0H9VP6VHY)* (2026)
 
 ### Online
 
